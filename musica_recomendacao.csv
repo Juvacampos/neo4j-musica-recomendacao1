@@ -9,10 +9,10 @@ Usuario,U007,Rafael,,,,,
 Usuario,U008,Bruna,,,,,
 Usuario,U009,Tiago,,,,,
 Usuario,U010,Mariana,,,,,
-Musica,M001,,Sol de Verão,MPB,,,, 
-Musica,M002,,Noite Azul,Jazz,,,, 
-Musica,M003,,Jazz Tropical,Jazz,,,, 
-Musica,M004,,Samba do Coração,Samba,,,, 
+Musica,M001,,Sol de Verão,MPB,,,,
+Musica,M002,,Noite Azul,Jazz,,,,
+Musica,M003,,Jazz Tropical,Jazz,,,,
+Musica,M004,,Samba do Coração,Samba,,,,
 Musica,M005,,Rock do Amanhã,Rock,,,, 
 Musica,M006,,Electronic Dreams,Eletrônica,,,, 
 Musica,M007,,Sertão Profundo,Sertanejo,,,, 
@@ -82,3 +82,4 @@ PERTENCE_A,,,,,,M009,G008
 PERTENCE_A,,,,,,M010,G009
 SIMILARIDADE,,,,,3,M003,M004
 SIMILARIDADE,,,,,2,M002,M003
+
